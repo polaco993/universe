@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My Universe: um espaço para conhecer os gostos, hobbies, projetos e planos de Anthony Moriale Natale.">
+  <meta name="theme-color" content="#0b0d14">
+  <title>My Universe | Anthony Moriale Natale</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Voltar ao início">
+      <span class="brand-mark">A<span>.</span></span>
+      <span>MY UNIVERSE</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#sobre">Sobre</a>
+      <a href="#universo">Meu universo</a>
+      <a href="#curaconnect">CuraConnect</a>
+      <a href="#futuro">Futuro</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">☼</button>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="inicio">
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><span class="pulse"></span> PORTFÓLIO PESSOAL · 2026</span>
+        <h1>Um mundo.<br><span>Várias versões</span><br>de mim.</h1>
+        <p class="hero-intro">Eu sou <strong>Anthony Moriale Natale</strong>. Este é um espaço para reunir meus gostos, interesses, projetos e ideias sobre o futuro.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#universo">Explorar meu universo <span>↗</span></a>
+          <a class="text-link" href="#sobre">Conhecer Anthony ↓</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>17</strong><span>anos</span></div>
+          <i></i>
+          <div><strong>28/05</strong><span>aniversário</span></div>
+          <i></i>
+          <div><strong>∞</strong><span>interesses</span></div>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-label="Composição abstrata representando diferentes universos">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="planet planet-main"><span>ANTHONY</span><small>MY WORLD</small></div>
+        <div class="planet planet-small p-one">♪</div>
+        <div class="planet planet-small p-two">✦</div>
+        <div class="planet planet-small p-three">⌘</div>
+        <div class="floating-note note-one">curiosidade</div>
+        <div class="floating-note note-two">criatividade</div>
+        <div class="floating-note note-three">propósito</div>
+      </div>
+      <a class="scroll-cue" href="#sobre"><span></span> role para explorar</a>
+    </section>
+
+    <section class="intro-section section-shell" id="sobre">
+      <div class="section-heading reveal">
+        <span class="eyebrow">01 / QUEM SOU EU</span>
+        <h2>Prazer, <span>Anthony.</span></h2>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-card glass-card reveal">
+          <div class="card-icon">✳</div>
+          <h3>Um pouco sobre mim</h3>
+          <p>Tenho 17 anos e gosto de explorar diferentes universos: da música ao cinema, dos animes aos jogos, da tecnologia aos projetos que podem fazer a diferença.</p>
+          <p>Este site é um retrato dos assuntos que despertam minha curiosidade e das ideias que quero levar mais longe.</p>
+        </div>
+        <div class="quote-card reveal">
+          <span class="quote-mark">“</span>
+          <p>Conhecer meus interesses também é uma forma de entender quem estou me tornando.</p>
+          <span class="quote-caption">— MY UNIVERSE</span>
+          <div class="quote-decoration">A.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="universe-section section-shell" id="universo">
+      <div class="section-heading reveal">
+        <span class="eyebrow">02 / EXPLORE</span>
+        <h2>Meu <span>universo.</span></h2>
+        <p class="section-description">Cada categoria revela um pedaço diferente daquilo que gosto e valorizo. Escolha uma porta e explore.</p>
+      </div>
+      <div class="filter-row reveal" role="group" aria-label="Filtrar categorias">
+        <button class="filter-chip active" data-filter="todos">Tudo</button>
+        <button class="filter-chip" data-filter="entretenimento">Entretenimento</button>
+        <button class="filter-chip" data-filter="interesses">Interesses</button>
+        <button class="filter-chip" data-filter="criacao">Criação</button>
+        <button class="filter-chip" data-filter="pessoal">Pessoal</button>
+      </div>
+      <div class="category-grid" id="categoryGrid">
+        <button class="category-card music-card reveal" data-category="music" data-group="entretenimento">
+          <span class="category-number">01</span><span class="category-symbol">♫</span>
+          <span class="category-name">Músicas</span><span class="category-desc">Ritmos, artistas e faixas que me acompanham.</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="category-card cinema-card reveal" data-category="cinema" data-group="entretenimento">
+          <span class="category-number">02</span><span class="category-symbol">▣</span>
+          <span class="category-name">Filmes & séries</span><span class="category-desc">Histórias, universos e grandes clássicos.</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="category-card anime-card featured-card reveal" data-category="anime" data-group="entretenimento">
+          <span class="featured-label">UMA DAS MINHAS MARCAS</span><span class="category-number">03</span><span class="category-symbol">✦</span>
+          <span class="category-name">Animes</span><span class="category-desc">Obras que emocionam e personagens que deixam marcas.</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="category-card games-card reveal" data-category="games" data-group="entretenimento">
+          <span class="category-number">04</span><span class="category-symbol">⌁</span>
+          <span class="category-name">Jogos</span><span class="category-desc">Diversão, competição e nostalgia.</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="category-card drawings-card reveal" data-category="drawings" data-group="entretenimento">
+          <span class="category-number">05</span><span class="category-symbol">✎</span>
+          <span class="category-name">Desenhos</span><span class="category-desc">Animações e personagens que fazem parte do repertório.</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="category-card faith-card reveal" data-category="faith" data-group="interesses">
+          <span class="category-number">06</span><span class="category-symbol">✧</span>
+          <span class="category-name">Cristão</span><span class="category-desc">Fé, valores e princípios.</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="category-card facts-card reveal" data-category="facts" data-group="interesses">
+          <span class="category-number">07</span><span class="category-symbol">?</span>
+          <span class="category-name">Curiosidades</span><span class="category-desc">Descobertas, fatos e assuntos inesperados.</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="category-card conditions-card reveal" data-category="conditions" data-group="interesses">
+          <span class="category-number">08</span><span class="category-symbol">◎</span>
+          <span class="category-name">Condições</span><span class="category-desc">Uma categoria reservada para completar depois.</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="category-card tech-card reveal" data-category="tech" data-group="criacao">
+          <span class="category-number">09</span><span class="category-symbol">⌘</span>
+          <span class="category-name">Tecnologias</span><span class="category-desc">Inovação, programação e possibilidades digitais.</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="category-card cura-card reveal" data-category="cura" data-group="criacao">
+          <span class="category-number">10</span><span class="category-symbol">◇</span>
+          <span class="category-name">CuraConnect</span><span class="category-desc">Um projeto que une tecnologia e humanização.</span><span class="card-arrow">↗</span>
+        </button>
+        <button class="category-card future-card reveal" data-category="future" data-group="pessoal">
+          <span class="category-number">11</span><span class="category-symbol">↗</span>
+          <span class="category-name">Futuro</span><span class="category-desc">Planos, objetivos e a vida que quero construir.</span><span class="card-arrow">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="feature-section section-shell" id="curaconnect">
+      <div class="section-heading reveal">
+        <span class="eyebrow">03 / PROJETO EM DESTAQUE</span>
+        <h2>Ideias que buscam<br><span>fazer a diferença.</span></h2>
+      </div>
+      <div class="cura-feature reveal">
+        <div class="cura-visual">
+          <img src="assets/curaconnect-logo.jpeg" alt="Logo do projeto CuraConnect" onerror="this.style.display='none'">
+          <div class="cura-orbit"></div>
+        </div>
+        <div class="cura-copy">
+          <span class="cura-tag">TECNOLOGIA · SAÚDE · HUMANIZAÇÃO</span>
+          <h3>CURACONNECT</h3>
+          <p class="cura-slogan">Fazendo a diferença com pequenos detalhes.</p>
+          <p>O CuraConnect nasceu da percepção de um problema humano: a dificuldade de manter familiares informados durante a internação hospitalar.</p>
+          <p>A proposta é organizar a comunicação entre equipe médica e familiares, tornando as informações relevantes mais claras e acessíveis, com apoio de inteligência artificial e respeito às autorizações de acesso.</p>
+          <div class="cura-pills"><span>Comunicação</span><span>Inteligência artificial</span><span>ODS 3 · Saúde e Bem-Estar</span></div>
+          <button class="button button-light" data-open="cura">Conhecer o projeto <span>↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="future-section section-shell" id="futuro">
+      <div class="section-heading reveal">
+        <span class="eyebrow">04 / OLHANDO ADIANTE</span>
+        <h2>O futuro não está pronto.<br><span>Está sendo construído.</span></h2>
+        <p class="section-description">Algumas das coisas que quero conquistar ao longo da minha trajetória.</p>
+      </div>
+      <div class="future-grid">
+        <article class="future-item reveal"><span>01</span><div class="future-icon">⌂</div><h3>Família</h3><p>Construir uma família e cultivar relações presentes, saudáveis e importantes.</p></article>
+        <article class="future-item reveal"><span>02</span><div class="future-icon">◈</div><h3>Estabilidade financeira</h3><p>Conquistar independência, segurança e liberdade para realizar objetivos.</p></article>
+        <article class="future-item reveal"><span>03</span><div class="future-icon">⌘</div><h3>Carreira em TI</h3><p>Desenvolver conhecimento, experiência e evoluir profissionalmente na tecnologia.</p></article>
+        <article class="future-item reveal"><span>04</span><div class="future-icon">↗</div><h3>Empreendedorismo</h3><p>Criar soluções, tirar ideias do papel e construir projetos com impacto.</p></article>
+      </div>
+    </section>
+
+    <section class="closing-section section-shell reveal">
+      <span class="eyebrow">FIM DA EXPLORAÇÃO? TALVEZ NÃO.</span>
+      <h2>Isso é só uma parte<br>do meu <span>universo.</span></h2>
+      <p>Interesses mudam, novas ideias aparecem e a história continua sendo escrita.</p>
+      <a class="button button-primary" href="#inicio">Voltar ao começo ↑</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#inicio"><span class="brand-mark">A<span>.</span></span><span>MY UNIVERSE</span></a>
+    <p>Feito por Anthony Moriale Natale · 2026</p>
+    <span class="footer-note">UM MUNDO, VÁRIAS VERSÕES DE MIM.</span>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Fechar">×</button>
+      <span class="eyebrow" id="modalEyebrow">EXPLORANDO</span>
+      <h2 id="modalTitle">Categoria</h2>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
